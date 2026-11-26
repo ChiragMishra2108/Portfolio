@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chirag Mishra - Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9fbfd;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        #navbar {
+            padding: 15px 20px;
+            font-size: 18px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            background-color: rgba(245, 235, 208, 0.95);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        #navbar a {
+            text-decoration: none;
+            color: rgba(127, 1, 31, 1);
+            font-weight: bold;
+            padding: 4px 8px;
+        }
+
+        #home-hero {
+            background-color: rgba(127, 1, 31, 1);
+            padding: 60px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        #name {
+            color: rgb(245, 235, 208);
+            font-size: 64px;
+            font-family: fantasy, Arial, sans-serif;
+            line-height: 1.1;
+            letter-spacing: 2px;
+        }
+
+        #photo {
+            height: 220px;
+            width: 220px;
+            border-radius: 50%;
+            border: 4px solid rgb(245, 235, 208);
+            background-image: url("Portfolio photo.png");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 30px;
+            background: #ffffff;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+
+        h2.section-title {
+            font-family: Cambria, Cochin, Georgia, serif;
+            font-size: 24px;
+            color: rgba(127, 1, 31, 1);
+            margin-bottom: 15px;
+            text-decoration: underline;
+        }
+
+        #aboutme-content {
+            font-size: 16px;
+            color: #444;
+        }
+
+        #aboutme-content a {
+            color: rgba(127, 1, 31, 1);
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        #aboutme-content a:hover {
+            text-decoration: underline;
+        }
+
+        .skills-list {
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+
+        .skills-list li {
+            margin-bottom: 8px;
+            font-size: 16px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            color: #777;
+            background: #f0f0f0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div id="navbar">
+        <a href="#home-hero">Home</a>
+        <a href="#about-section">About Me</a>
+        <a href="#skills-section">My Skills</a>
+        <a href="#contact-section">Contact Me</a>
+    </div>
+    <div id="home-hero">
+        <div id="name">CHIRAG<br>MISHRA</div>
+        <div id="photo"></div>
+    </div>
+    <div class="container" id="about-section">
+        <h2 class="section-title">ABOUT ME</h2>
+        <div id="aboutme-content">
+            <p>
+                Hey! I'm a Computer Science Engineering student at 
+                <a href="https://share.google/LnsWSO8HjjTq8Lvjb" target="_blank">IIIT Sonipat</a>, 
+                passionate about technology, programming, and creative problem-solving.
+            </p>
+            <br>
+            <p>
+                I'm currently building my foundation in programming with <b>C</b> and <b>Java</b> while exploring <b>C++</b>, <b>HTML</b>, and <b>CSS</b> to develop my skills in software development and web design. I enjoy learning new technologies, experimenting with ideas, and turning concepts into real-world projects.
+            </p>
+            <br>
+            <p>
+                <b>Beyond coding:</b> I'm interested in <b>gaming</b>, <b>sports</b>, and exploring creative ways to combine technology with design. I believe in continuous learning, staying curious, and improving myself one project at a time.
+            </p>
+        </div>
+    </div>
+    <div class="container" id="skills-section">
+        <h2 class="section-title">MY SKILLS</h2>
+        
+        <p><strong>Currently Learning & Languages:</strong></p>
+        <ul class="skills-list">
+            <li>C</li>
+            <li>C++</li>
+            <li>Java</li>
+            <li>HTML & CSS</li>
+        </ul>
+        <br>
+        <p><strong>Interests & Creative Skills:</strong></p>
+        <ul class="skills-list">
+            <li>Software Development</li>
+            <li>Web Design</li>
+        </ul>
+    </div>
+    <div class="container" id="contact-section">
+        <h2 class="section-title">CONTACT ME</h2>
+        <p>Feel free to reach out or just to say hi!</p>
+        <br>
+        <p><strong>Email:</strong>chiragmishra2108@gmail.com</p>
+        <p><strong>Location:</strong> IIIT Sonipat, Haryana, India</p>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        &copy; Chirag Mishra. Built with HTML & CSS.
+    </footer>
+
+</body>
+</html>
